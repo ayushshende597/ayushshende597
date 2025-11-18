@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ayush D. Shende</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
-<img align="right" alt"coding" width"50px" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmFwd3hpbnh1ZmlsZ3l3djRxNG0wdTM3MnF0aGsweTV1MmR2ODc1byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GghGKaZ8JeHJx0apQC/giphy.gif">
+<img align="right" alt"coding" width="50px" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmFwd3hpbnh1ZmlsZ3l3djRxNG0wdTM3MnF0aGsweTV1MmR2ODc1byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GghGKaZ8JeHJx0apQC/giphy.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ayushshende597&label=Profile%20views&color=0e75b6&style=flat" alt="ayushshende597" /> </p>
 
